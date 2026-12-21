@@ -1,0 +1,33 @@
+{
+ "n": 3571,
+ "name": "Color & White Balance Light Calculator",
+ "function": "works the light for color frames: exposure value, ISO stops and equivalent aperture/shutter pairs",
+ "palette": "#e879f9",
+ "layout": "grid",
+ "port": 35710,
+ "defaults": [
+  5.6,
+  250.0,
+  200.0,
+  0.0
+ ],
+ "result": [
+  12.94,
+  1.0,
+  122.5,
+  5.6
+ ],
+ "inputs": [
+  "Aperture (f-number)",
+  "Shutter (1/x s, enter x)",
+  "ISO",
+  "ND filter (stops)"
+ ],
+ "outputs": [
+  "Exposure value EV (ISO 100)",
+  "ISO stops above 100",
+  "Equivalent shutter at f/8 (1/x)",
+  "Equivalent aperture at 1/250 (f)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"44\" fill=\"none\" stroke=\"#e879f9\" stroke-width=\"10\" stroke-dasharray=\"28 10\"/><circle cx=\"60\" cy=\"60\" r=\"14\" fill=\"#e879f9\"/></svg>"
+}
